@@ -1,0 +1,34 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"body": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Duis mollit et eiusmod elit ad."
+						}
+					}
+				]
+			},
+			"heading": {
+				"__TYPE__": "FieldContent",
+				"value": "rapidly",
+				"type": "Text"
+			},
+			"button": {
+				"__TYPE__": "LinkContent",
+				"key": "1e1a6629-211d-4c16-ac59-a8a2e4f3f3f2",
+				"value": {
+					"__TYPE__": "ExternalLink",
+					"url": "http://google.com",
+					"text": "short"
+				}
+			}
+		},
+		"items": []
+	}
+]
